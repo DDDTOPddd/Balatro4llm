@@ -1,0 +1,20 @@
+{
+  "name": "balatro4llm-local",
+  "interface": {
+    "displayName": "Balatro4llm Local"
+  },
+  "plugins": [
+    {
+      "name": "balatro4llm",
+      "source": {
+        "source": "local",
+        "path": "./balatro4llm"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Entertainment"
+    }
+  ]
+}

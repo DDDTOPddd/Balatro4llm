@@ -1,0 +1,10 @@
+{
+  "name": "balatro4llm",
+  "version": "0.8.0",
+  "description": "Play Balatro using the local MCP bridge and the bundled strategy guide.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Balatro4llm"
+  }
+}
